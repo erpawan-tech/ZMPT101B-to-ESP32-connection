@@ -28,3 +28,7 @@ Schottky diodes are used because their low forward voltage starts clamping befor
 
 - The ESP32 ADC is not linear near 0 V and 3.3 V; keep the normal signal in the middle, as here.
 - Used with the [3-phase energy monitor dashboard](https://github.com/erpawan-tech/energy-monitor-dashboardv4).
+
+## License
+
+[MIT](LICENSE) (c) 2026 Pawan Singh.
